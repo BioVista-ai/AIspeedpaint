@@ -27,7 +27,8 @@ Turn an ordinary image into an engaging speed-painting presentation with customi
 
 ### Main Interface
 
-![BioVista Speed Painting Studio](images/screenshot.png)
+<img width="1917" height="1029" alt="Screenshot 2026-12-16 042805" src="https://github.com/user-attachments/assets/58154d26-937b-4fcc-820b-dd5af8069aa0" />
+
 
 ### Supported Drawing Tools
 
@@ -55,7 +56,7 @@ See how BioVista Speed Painting Studio transforms an original image into a simul
 
 **Original Image → Line Art → Animated Drawing → Final Artwork**
 
-[▶ Watch the Speed Painting Demo](assets/demo.mp4)
+[▶ Watch the Speed Painting Demo](video/Result.mp4)
 
 *The demonstration showcases a green logo being progressively recreated through a simulated hand-and-pencil drawing animation.*
 
@@ -198,10 +199,6 @@ The application combines:
 | Developer | BioVista |
 | Category | AI Drawing & Video Generation |
 | Output | MP4 Speed-Painting Videos |
-
-## 📄 License
-
-Add your applicable software license information here.
 
 ---
 
