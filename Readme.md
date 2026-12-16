@@ -190,18 +190,6 @@ The application combines:
 - Creative video production
 - Logo and illustration animation
 
-## 📋 Project Information
-
-| Property | Details |
-|---|---|
-| Project | BioVista Speed Painting Studio |
-| Version | 1.0.0 |
-| Developer | BioVista |
-| Category | AI Drawing & Video Generation |
-| Output | MP4 Speed-Painting Videos |
-
----
-
 ## ⭐ Support the Project
 
 If you find BioVista Speed Painting Studio interesting, consider starring this repository and sharing it with other AI enthusiasts, digital artists, and developers.
