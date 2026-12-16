@@ -56,7 +56,10 @@ See how BioVista Speed Painting Studio transforms an original image into a simul
 
 **Original Image → Line Art → Animated Drawing → Final Artwork**
 
-[▶ Watch the Speed Painting Demo](video/Result.mp4)
+<img width="400" height="214" alt="Result" src="https://github.com/user-attachments/assets/4902abd2-1767-4d01-b840-dc3e58566329" />
+
+
+
 
 *The demonstration showcases a green logo being progressively recreated through a simulated hand-and-pencil drawing animation.*
 
